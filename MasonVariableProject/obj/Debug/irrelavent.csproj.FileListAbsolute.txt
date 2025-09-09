@@ -1,0 +1,8 @@
+C:\mason unity\irrelavent\irrelavent\bin\Debug\irrelavent.exe.config
+C:\mason unity\irrelavent\irrelavent\bin\Debug\irrelavent.exe
+C:\mason unity\irrelavent\irrelavent\bin\Debug\irrelavent.pdb
+C:\mason unity\irrelavent\irrelavent\obj\Debug\irrelavent.csproj.AssemblyReference.cache
+C:\mason unity\irrelavent\irrelavent\obj\Debug\irrelavent.csproj.CoreCompileInputs.cache
+C:\mason unity\irrelavent\irrelavent\obj\Debug\irrelavent.exe
+C:\mason unity\irrelavent\irrelavent\obj\Debug\irrelavent.pdb
+C:\mason unity\irrelavent\irrelavent\obj\Debug\irrelavent.exe.config
